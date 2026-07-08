@@ -1,0 +1,798 @@
+/*=========================================
+            GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=========================================
+            RESET
+=========================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/*=========================================
+            BODY
+=========================================*/
+
+body{
+
+    background:#f4f7fc;
+
+    color:#333;
+
+}
+
+/*=========================================
+            HEADER
+=========================================*/
+
+header{
+
+    width:100%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+}
+
+/*=========================================
+            LOGO
+=========================================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo i{
+
+    font-size:34px;
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+/*=========================================
+            HERO
+=========================================*/
+
+.hero{
+
+    width:100%;
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    opacity:.95;
+
+}
+
+/*=========================================
+        SECTION TITLE
+=========================================*/
+
+section h2{
+
+    text-align:center;
+
+    color:#2563eb;
+
+    margin-bottom:25px;
+
+    font-size:30px;
+
+}
+/*=========================================
+            EMPLOYEE SECTION
+=========================================*/
+
+.employee-section{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px 20px;
+
+}
+
+/*=========================================
+            EMPLOYEE FORM
+=========================================*/
+
+.employee-form{
+
+    width:100%;
+
+    max-width:700px;
+
+    background:#ffffff;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.10);
+
+}
+
+/*=========================================
+            INPUT FIELDS
+=========================================*/
+
+.employee-form input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.employee-form input:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 8px rgba(37,99,235,.25);
+
+}
+
+/*=========================================
+            SAVE BUTTON
+=========================================*/
+
+.employee-form button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.employee-form button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/*=========================================
+            SEARCH SECTION
+=========================================*/
+
+.search-section{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:20px auto 50px;
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.10);
+
+}
+
+.search-section input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.search-section input:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 8px rgba(37,99,235,.25);
+
+}
+
+.search-section button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#16a34a;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-section button:hover{
+
+    background:#15803d;
+
+    transform:translateY(-2px);
+
+}
+/*=========================================
+        EMPLOYEE LIST
+=========================================*/
+
+.employee-list{
+
+    width:100%;
+
+    padding:60px 8%;
+
+}
+
+/*=========================================
+        EMPLOYEE CONTAINER
+=========================================*/
+
+#employeeContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+/*=========================================
+        EMPLOYEE CARD
+=========================================*/
+
+.employee-card{
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+    transition:.3s;
+
+    border-top:5px solid #2563eb;
+
+}
+
+.employee-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+/*=========================================
+        EMPLOYEE NAME
+=========================================*/
+
+.employee-card h2{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+    font-size:26px;
+
+}
+
+/*=========================================
+        EMPLOYEE DETAILS
+=========================================*/
+
+.employee-card p{
+
+    margin:10px 0;
+
+    font-size:16px;
+
+    color:#444;
+
+    line-height:1.6;
+
+}
+
+.employee-card strong{
+
+    color:#111827;
+
+}
+
+/*=========================================
+        BUTTON CONTAINER
+=========================================*/
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+/*=========================================
+        EDIT BUTTON
+=========================================*/
+
+.buttons button{
+
+    flex:1;
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.buttons button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*=========================================
+        DELETE BUTTON
+=========================================*/
+
+.delete-btn{
+
+    background:#ef4444 !important;
+
+}
+
+.delete-btn:hover{
+
+    background:#dc2626 !important;
+
+}
+
+/*=========================================
+        NO DATA MESSAGE
+=========================================*/
+
+#employeeContainer h2{
+
+    text-align:center;
+
+    grid-column:1/-1;
+
+    color:#ef4444;
+
+    font-size:28px;
+
+}
+/*=========================================
+                FOOTER
+=========================================*/
+
+footer{
+
+    width:100%;
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:60px;
+
+}
+
+footer p{
+
+    font-size:16px;
+
+    letter-spacing:.5px;
+
+}
+
+/*=========================================
+            SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f1f1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*=========================================
+            ANIMATIONS
+=========================================*/
+
+.employee-form{
+
+    animation:slideDown .8s ease;
+
+}
+
+.search-section{
+
+    animation:slideUp .8s ease;
+
+}
+
+.employee-card{
+
+    animation:fadeIn .7s ease;
+
+}
+
+@keyframes slideDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.logo h2{
+
+font-size:22px;
+
+}
+
+.employee-form,
+
+.search-section{
+
+max-width:90%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+padding:15px 20px;
+
+}
+
+.logo{
+
+flex-direction:column;
+
+gap:8px;
+
+text-align:center;
+
+}
+
+.logo h2{
+
+font-size:20px;
+
+}
+
+.hero{
+
+padding:50px 20px;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.employee-form{
+
+padding:25px;
+
+}
+
+.search-section{
+
+padding:25px;
+
+}
+
+.employee-card{
+
+padding:20px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+.buttons button{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:24px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.employee-form input,
+
+.search-section input{
+
+font-size:15px;
+
+padding:12px;
+
+}
+
+.employee-form button,
+
+.search-section button{
+
+font-size:16px;
+
+padding:12px;
+
+}
+
+.employee-card h2{
+
+font-size:22px;
+
+}
+
+.employee-card p{
+
+font-size:15px;
+
+}
+
+footer p{
+
+font-size:14px;
+
+}
+
+}
